@@ -1,1 +1,1 @@
-# .github
+Contact: helpdesk@goodwill.ab.ca
